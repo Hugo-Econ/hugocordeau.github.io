@@ -1,9 +1,56 @@
-# Site settings shown in the left sidebar of the Minimal theme
-title: Hugo Cordeau
-description: Assistant Professor of Economics, Concordia University
-logo: /photo.jpeg
+# ----------------------------------------------------------------------
+# Settings for the whole site. Change text here and every page follows.
+# ----------------------------------------------------------------------
 
-# Theme
-remote_theme: pages-themes/minimal@v0.2.0
+title: Hugo Cordeau
+position: Assistant Professor of Economics
+affiliation: Concordia University
+email: hugo.cordeau@mail.utoronto.ca
+
+# One or two sentences shown by Google and when the site is shared.
+description: >-
+  Assistant Professor of Economics at Concordia University. Research in
+  environmental and urban economics: climate policy, transportation and
+  decarbonization.
+
+# Address of the site.
+url: https://www.cordeauhugo.com
+
+# Menu, in order.
+nav:
+  - title: Home
+    url: /
+  - title: Research
+    url: /research/
+  - title: Media
+    url: /media/
+  - title: CV
+    url: /cv.pdf
+
+# Profile links shown under the menu. To show one, delete the "#" at the
+# start of its two lines (keep the two spaces before the dash).
+links:
+#  - name: Google Scholar
+#    url: https://scholar.google.com/citations?user=PUT-YOUR-ID-HERE
+#  - name: LinkedIn
+#    url: https://www.linkedin.com/in/hugo-cordeau-43b76310a/
+#  - name: X
+#    url: https://twitter.com/cordeau_
+#  - name: GitHub
+#    url: https://github.com/Hugo-Econ
+
+# Pictures. They are made from photo.jpeg by _tools/make_images.py.
+photo: /assets/img/portrait.jpg
+photo_small: /assets/img/avatar.jpg
+share_image: /assets/img/social-card.jpg
+
+# ----------------------------------------------------------------------
+# Technical settings. No need to touch these.
+# ----------------------------------------------------------------------
+lang: en
+theme: null   # no outside theme: the look is in _layouts/ and assets/css/site.css
 plugins:
-  - jekyll-remote-theme
+  - jekyll-sitemap
+exclude:
+  - README.md
+  - photo.jpeg

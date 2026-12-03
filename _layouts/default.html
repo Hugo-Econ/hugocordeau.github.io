@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- if page.url == "/" %}
+    {%- assign page_title = site.title | append: " | " | append: site.position | append: ", " | append: site.affiliation %}
+  {%- else %}
+    {%- assign page_title = page.title | append: " | " | append: site.title %}
+  {%- endif %}
+  {%- assign page_description = page.description | default: site.description | strip_newlines %}
+  <title>{{ page_title | escape }}</title>
+  <meta name="description" content="{{ page_description | escape }}">
+  <meta name="author" content="{{ site.title | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {%- if page.noindex %}
+  <meta name="robots" content="noindex">
+  {%- endif %}
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.title | escape }}">
+  <meta property="og:title" content="{{ page_title | escape }}">
+  <meta property="og:description" content="{{ page_description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ site.share_image | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#fcfbf8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16181b" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/img/favicon-32.png' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
+  {%- if page.url == "/" %}
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": {{ site.title | jsonify }},
+    "jobTitle": {{ site.position | jsonify }},
+    "affiliation": { "@type": "CollegeOrUniversity", "name": {{ site.affiliation | jsonify }} },
+    "url": {{ "/" | absolute_url | jsonify }},
+    "image": {{ site.photo | absolute_url | jsonify }},
+    "sameAs": [{% for link in site.links %}{{ link.url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+  }
+  </script>
+  {%- endif %}
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <div class="page">
+    <header class="sidebar">
+      <picture>
+        <source media="(max-width: 56em)" srcset="{{ site.photo_small | relative_url }}" width="240" height="240">
+        <img class="portrait" src="{{ site.photo | relative_url }}" alt="Portrait of {{ site.title | escape }}" width="480" height="600">
+      </picture>
+
+      <div class="identity">
+        {%- if page.url == "/" %}
+        <h1 class="name">{{ site.title }}</h1>
+        {%- else %}
+        <p class="name"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
+        {%- endif %}
+        <p class="role">{{ site.position }}<br>{{ site.affiliation }}</p>
+      </div>
+
+      <nav class="menu" aria-label="Main">
+        <ul>
+          {%- for item in site.nav %}
+          <li><a href="{{ item.url | relative_url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+          {%- endfor %}
+        </ul>
+      </nav>
+
+      <ul class="links">
+        <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+        {%- for link in site.links %}
+        <li><a href="{{ link.url }}" rel="me">{{ link.name }}</a></li>
+        {%- endfor %}
+      </ul>
+    </header>
+
+    <main id="content">
+      {%- unless page.url == "/" %}
+      <h1>{{ page.title }}</h1>
+      {%- endunless %}
+      {{ content }}
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; {{ site.time | date: '%Y' }} {{ site.title }} &middot; Updated {{ site.time | date: '%B %Y' }}<span class="footer-email"> &middot; <a href="mailto:{{ site.email }}">{{ site.email }}</a>{% for link in site.links %} &middot; <a href="{{ link.url }}">{{ link.name }}</a>{% endfor %}</span></p>
+    </footer>
+  </div>
+</body>
+</html>

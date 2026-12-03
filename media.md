@@ -1,8 +1,7 @@
 ---
 title: Media
+permalink: /media/
 ---
-
-[Home](index.md) · [Research](research.md) · [CV](cv.pdf)
 
 ## Selected Op-Eds
 
@@ -21,7 +20,7 @@ title: Media
 - [La communication en temps de crise climatique](https://policyoptions.irpp.org/fr/magazines/march-2023/la-communication-en-temps-de-crise-climatique/), Options Politiques, 06/03/2023
 - [Que faire avec le marché du carbone?](https://www.lapresse.ca/debats/opinions/2022-12-17/que-faire-avec-le-marche-du-carbone.php), La Presse, 17/12/2022
 - [Polarisation, action climatique et subvention : le cas canadien](https://policyoptions.irpp.org/magazines/december-2022/polarisation-action-climatique-et-subvention-le-cas-canadien/), Options Politiques, 08/12/2022
-- [The green love triangle: carbon tax, carbon leakage and the climate club](https://www.nationalobserver.com/2022/11/07/opinion/green-love-triangle-carbon-tax-carbon-leakage-climate-club), National Observer, 07/10/2022
+- [The green love triangle: carbon tax, carbon leakage and the climate club](https://www.nationalobserver.com/2022/11/07/opinion/green-love-triangle-carbon-tax-carbon-leakage-climate-club), National Observer, 07/11/2022
 - [Cette femme qui m'inspire](https://www.ledevoir.com/opinion/libre-opinion/762471/libre-opinion-emilise-lessard-therrien-cette-femme-qui-m-inspire), Le Devoir, 08/10/2022
 - [La Course vers la Carboneutralité](https://www.lapresse.ca/debats/opinions/2022-08-22/la-course-vers-la-carboneutralite.php), La Presse, 22/08/2022
 - [L'éléphant dans la pièce du plan climatique fédéral](https://www.lapresse.ca/debats/opinions/2022-07-28/l-elephant-dans-la-piece-du-plan-climatique-federal.php), La Presse, 28/07/2022
@@ -31,8 +30,8 @@ title: Media
 - [Le meilleur des mondes selon Elon Musk](https://policyoptions.irpp.org/magazines/may-2022/le-meilleur-des-mondes-selon-elon-musk/), Options Politiques, 12/05/2022
 - [Une banque du Carbone pour donner une voix aux générations futures](https://www.lapresse.ca/debats/opinions/2022-04-21/crise-climatique/une-banque-du-carbone-pour-donner-une-voix-aux-generations-futures.php), La Presse, 21/04/2022
 - [Le temps des environnementalistes viendra](https://www.ledevoir.com/opinion/libre-opinion/700737/libre-opinion-le-temps-des-environnementalistes-viendra), Le Devoir, 19/04/2022
-- [La capture du carbone : mirage ou réalité?](https://www.lesaffaires.com/secteurs-d-activite/general/la-capture-du-carbone-mirage-ou-realite/632286), Les Affaires, 12/04/2022
-- [Que penser du dernier plan climatique du Canada?](https://www.lesaffaires.com/blogues/le-courrier-des-lecteurs/que-penser-du-dernier-plan-climatique-du-canada/631997), Les Affaires, 04/04/2022
+- [La capture du carbone : mirage ou réalité?](https://www.lesaffaires.com/secteurs/general/la-capture-du-carbone-mirage-ou-realite-2/), Les Affaires, 12/04/2022
+- [Que penser du dernier plan climatique du Canada?](https://www.lesaffaires.com/sans-section/que-penser-du-dernier-plan-climatique-du-canada-2/), Les Affaires, 04/04/2022
 - [Le bon moment d'augmenter la taxe carbone](https://www.ledevoir.com/opinion/libre-opinion/694758/libre-opinion-le-bon-moment-pour-augmenter-la-taxe-carbone), Le Devoir, 02/04/2022
 - [Un budget carbone, d'accord, mais comment?](https://www.lapresse.ca/debats/opinions/2022-03-19/un-budget-carbone-d-accord-mais-comment.php), La Presse, 19/03/2022
 - [Un Fonds pour l'action climatique](https://www.lapresse.ca/debats/opinions/2022-01-10/celi-2-0/un-fonds-pour-l-action-climatique.php), La Presse, 10/01/2022
@@ -42,8 +41,8 @@ title: Media
 
 - [Should Canada ease its 100% tariff on electric vehicles from China amid trade war with U.S.?](https://www.cbc.ca/news/canada/canada-china-electric-vehicles-1.7486204), CBC, 20/03/2025
 - [Entrevue sur la taxe carbone](https://drive.google.com/file/d/1geqFka_54_Vbu-LtsJRcV43r2jmGq1Na/view?usp=sharing), RDI Économie, 17/09/2024
-- [Entrevue sur le plan d'habitation fédéral](https://ici.radio-canada.ca/ohdio/premiere/emissions/la-croisee/episodes/755235/rattrapage-mardi-16-avril-2024/4), Radio-Canada, 18/04/2024
-- [Entrevue sur la mise à jour économique : logement et taxe carbone](https://ici.radio-canada.ca/ohdio/premiere/emissions/dans-la-mosaique/episodes/753091/rattrapage-mercredi-22-novembre-2023/7), Radio-Canada, 22/11/2023
+- [Entrevue sur le plan d'habitation fédéral](https://ici.radio-canada.ca/ohdio/premiere/emissions/la-croisee/segments/rattrapage/1694380/partage-competences-federales-provinciales-et-construction-logement), Radio-Canada, 16/04/2024
+- [Entrevue sur la mise à jour économique : logement et taxe carbone](https://ici.radio-canada.ca/ohdio/premiere/emissions/dans-la-mosaique/segments/rattrapage/1170641/retour-sur-enonce-economique), Radio-Canada, 22/11/2023
 - [Combien coûtent les feux de forêt?](https://ici.radio-canada.ca/ohdio/premiere/emissions/y-a-pas-deux-matins-pareils/episodes/705430/rattrapage-jeudi-8-juin-2023), Radio-Canada, 08/06/2023
 - [Plus de compteurs de vélo pour forger la culture cycliste](https://www.lesoleil.com/actualites/actualites-locales/la-capitale/2023/05/20/plus-de-compteurs-de-velo-pour-forger-la-culture-cycliste-4VX5EM3SDVFVZJZFRSCA6YG75Q/), Le Soleil, 20/05/2023
 - [GES : « Raser le mouton conduira à une catastrophe »](https://www.lapresse.ca/affaires/chroniques/2023-03-06/ges/raser-le-mouton-conduira-a-une-catastrophe.php), La Presse, 06/03/2023

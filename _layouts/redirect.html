@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ page.title | default: site.title | escape }} | {{ site.title | escape }}</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="{{ page.new_address | absolute_url }}">
+  <meta http-equiv="refresh" content="0; url={{ page.new_address | relative_url }}">
+</head>
+<body>
+  <p>This page has moved to <a href="{{ page.new_address | relative_url }}">{{ page.new_address | absolute_url }}</a>.</p>
+</body>
+</html>

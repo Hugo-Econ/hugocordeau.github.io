@@ -1,0 +1,6 @@
+# Local build and preview output: never part of the site
+_site/
+.jekyll-cache/
+_tools/_preview_site/
+_tools/__pycache__/
+_tools/link_report.csv

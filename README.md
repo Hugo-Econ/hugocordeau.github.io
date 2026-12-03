@@ -1,0 +1,59 @@
+# cordeauhugo.com
+
+Source of my website, <https://www.cordeauhugo.com>. GitHub rebuilds the site by itself about a minute after any change to this repository.
+
+## How to change things
+
+| I want to…                                      | What to do                                              |
+| ----------------------------------------------- | ------------------------------------------------------- |
+| Change the bio or contact details               | edit `index.md`                                         |
+| Add or edit a paper                             | edit `research.md`                                      |
+| Add an op-ed or an interview                    | edit `media.md`                                         |
+| Replace my CV                                   | upload a new file named `cv.pdf` (same name)            |
+| Change my title, e-mail, menu or profile links  | edit `_config.yml`                                      |
+| Change the photo                                | replace `photo.jpeg`, then run `_tools/make_images.py`  |
+| Change colours or fonts                         | edit the top of `assets/css/site.css`                   |
+
+On github.com: open the file, click the pencil, edit, then **Commit changes**. To replace the CV: **Add file → Upload files**.
+
+### A paper (copy into `research.md`)
+
+```markdown
+### Title of the Paper
+with Co-author One and Co-author Two<br>
+*Journal Name*, 2027 · [Paper](papers/my-paper.pdf)
+
+<details>
+<summary>Abstract</summary>
+<p>The abstract, as one paragraph.</p>
+</details>
+```
+
+Leave out the lines that do not apply. A PDF uploaded to a `papers` folder can be linked as shown.
+
+### A media item (copy into `media.md`)
+
+```markdown
+- [Title of the piece](https://address-of-the-piece), Name of the Outlet, DD/MM/YYYY
+```
+
+## What is in here
+
+| File or folder        | Role                                                                    |
+| --------------------- | ----------------------------------------------------------------------- |
+| `index.md`, `research.md`, `media.md` | the three pages                                         |
+| `cv.pdf`              | the CV behind the "CV" menu item                                        |
+| `_config.yml`         | name, title, e-mail, menu, profile links                                |
+| `_layouts/`           | the frame around every page (sidebar, menu, footer)                     |
+| `assets/`             | the stylesheet and the pictures used by the pages                       |
+| `photo.jpeg`          | the original photo; the pictures in `assets/img/` are cut from it       |
+| `404.md`              | the "page not found" page                                               |
+| `old-links/`          | sends visitors of the old site's addresses (`/cv`, the old media page) to the new ones |
+| `CNAME`               | tells GitHub the site lives at www.cordeauhugo.com. Do not delete it.   |
+| `_tools/`             | helper scripts, run on my computer: `make_images.py`, `check_links.py`, `preview.py` |
+
+## Hosting
+
+- Served by GitHub Pages from the `main` branch of this repository.
+- The domain `cordeauhugo.com` is registered at Wix. Its DNS points here: four `A` records for `cordeauhugo.com` (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) and a `CNAME` record sending `www` to `hugo-econ.github.io`.
+- If the site stops updating, look at the **Actions** tab of this repository: a red cross there shows the error.
