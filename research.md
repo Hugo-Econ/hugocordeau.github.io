@@ -14,7 +14,7 @@ permalink: /research/
 </details>
 
 ### The Impact of On-street Charging Stations and Charging Congestion on EV Adoption
-with Katalin Springel and Eric Nussbaum<br>
+with [Katalin Springel](https://sites.google.com/site/springelkatalin/) and [Eric Nussbaum](https://ericwnussbaum.github.io/)<br>
 Best student short presentation, CREEA
 
 <details>
@@ -23,7 +23,7 @@ Best student short presentation, CREEA
 </details>
 
 ### The Impact of Violent Crimes on Commuting: Evidence from Toronto
-with William Arbour and Émile Gendreau Côté
+with [William Arbour](https://www.williamarbour.com/) and Émile Gendreau Côté
 
 <details>
 <summary>Abstract</summary>
@@ -40,14 +40,14 @@ with William Arbour and Émile Gendreau Côté
 ## Work in Progress
 
 ### Who Bears the Risk? Data Center Entry, Utility Pricing, and Large Load Tariffs
-with Jacquelyn Pless and Zhenxuan Wang
+with [Jacquelyn Pless](https://jacquelynpless.com/) and [Zhenxuan Wang](https://www.zhenxuanwang.org/)
 
 ### Carbon Taxes Are Not Enough: Network Externalities and the Case for Industrial Policy
 
 ## Publications
 
 ### Reproducibility and robustness of economics and political science research
-with Abel Brodeur et al., *Nature*, 652:151–156, 2026 · [Article](https://doi.org/10.1038/s41586-026-10251-x)
+with [Abel Brodeur](https://sites.google.com/site/abelbrodeur/) et al., *Nature*, 652:151–156, 2026 · [Article](https://doi.org/10.1038/s41586-026-10251-x)
 
 ### The Economic Effects of Long-Term Climate Change: Evidence from the Little Ice Age: Replication
-with Nikolai Cook, Tongzhe Li, and Taylor Wright, *Economic Inquiry*, 64:212–220, 2026 · [Article](https://doi.org/10.1111/ecin.70013)
+with [Nikolai Cook](https://sites.google.com/site/nikolaimcook/home), [Tongzhe Li](https://sites.google.com/view/tongzheliwsu/home), and [Taylor Wright](https://taylorjwright.github.io/), *Economic Inquiry*, 64:212–220, 2026 · [Article](https://doi.org/10.1111/ecin.70013)

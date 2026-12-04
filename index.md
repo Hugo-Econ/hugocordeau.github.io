@@ -10,4 +10,4 @@ Department of Economics, Concordia University<br>
 1455 De Maisonneuve Blvd. W., Office H-1155.21<br>
 Montreal, QC H3G 1M8
 
-Email: [hugo.cordeau@mail.utoronto.ca](mailto:hugo.cordeau@mail.utoronto.ca)
+Email: [{{ site.email }}](mailto:{{ site.email }})
