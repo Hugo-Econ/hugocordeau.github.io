@@ -11,7 +11,7 @@ Source of my website, <https://www.cordeauhugo.com>. GitHub rebuilds the site by
 | Add an op-ed or an interview                    | edit `media.md`                                         |
 | Replace my CV                                   | upload a new file named `cv.pdf` (same name)            |
 | Change my title, e-mail, menu or profile links  | edit `_config.yml`                                      |
-| Change the photo                                | replace `photo.jpeg`, then run `_tools/make_images.py`  |
+| Change the photo                                | see **The photo** below                                 |
 | Change colours or fonts                         | edit the top of `assets/css/site.css`                   |
 
 On github.com: open the file, click the pencil, edit, then **Commit changes**. To replace the CV: **Add file → Upload files**.
@@ -20,7 +20,7 @@ On github.com: open the file, click the pencil, edit, then **Commit changes**. T
 
 ```markdown
 ### Title of the Paper
-with Co-author One and Co-author Two<br>
+with [Co-author One](https://address-of-their-website) and Co-author Two<br>
 *Journal Name*, 2027 · [Paper](papers/my-paper.pdf)
 
 <details>
@@ -29,7 +29,9 @@ with Co-author One and Co-author Two<br>
 </details>
 ```
 
-Leave out the lines that do not apply. A PDF uploaded to a `papers` folder can be linked as shown.
+Leave out the lines that do not apply. A co-author's name is a link when written as `[Name](address)`, plain text otherwise.
+
+To link a PDF: on github.com open the `papers` folder, then **Add file → Upload files**. The name in the link must match the file name exactly, capitals included.
 
 ### A media item (copy into `media.md`)
 
@@ -37,12 +39,23 @@ Leave out the lines that do not apply. A PDF uploaded to a `papers` folder can b
 - [Title of the piece](https://address-of-the-piece), Name of the Outlet, DD/MM/YYYY
 ```
 
+If a title contains the character `|`, write a dash instead: a `|` would turn the line into a table.
+
+### The photo
+
+The pages do not show `photo.jpeg` itself but pictures cut from it, kept in `assets/img/`. This one is done on my computer, not on github.com:
+
+1. Replace `photo.jpeg` in the site folder.
+2. Open `_tools/make_images.py`. The three crop boxes (`PORTRAIT_BOX`, `AVATAR_BOX`, `CARD_BOX`) are in pixels of the current 2048 × 1536 photo: set them for the new photo, then run the file.
+3. Look at the new pictures in `assets/img/`, then put them on GitHub: open the `assets/img` folder there and use **Add file → Upload files**. Upload `photo.jpeg` at the top level the same way.
+
 ## What is in here
 
 | File or folder        | Role                                                                    |
 | --------------------- | ----------------------------------------------------------------------- |
 | `index.md`, `research.md`, `media.md` | the three pages                                         |
 | `cv.pdf`              | the CV behind the "CV" menu item                                        |
+| `papers/`             | PDFs of my papers, linked from `research.md` (empty for now)            |
 | `_config.yml`         | name, title, e-mail, menu, profile links                                |
 | `_layouts/`           | the frame around every page (sidebar, menu, footer)                     |
 | `assets/`             | the stylesheet and the pictures used by the pages                       |

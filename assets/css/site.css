@@ -17,7 +17,9 @@
 }
 
 /* Colours used when the visitor's device is set to dark mode.
-   Delete this block to keep the light look everywhere. */
+   To keep the light look everywhere: delete this block, change
+   "color-scheme: light dark" just above to "color-scheme: light", and delete
+   the second theme-color line in _layouts/default.html. */
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #16181b;
@@ -111,6 +113,13 @@ img {
   .sidebar {
     position: sticky;
     top: 4rem;
+  }
+}
+
+/* With profile links (_config.yml) the sidebar is taller: it needs a taller window. */
+@media (min-width: 56.0625em) and (max-height: 51.9375em) {
+  .sidebar-with-links {
+    position: static;
   }
 }
 
@@ -299,6 +308,7 @@ summary {
   letter-spacing: 0.07em;
   text-transform: uppercase;
   list-style: none;
+  -webkit-user-select: none;
   user-select: none;
 }
 
@@ -306,8 +316,10 @@ summary::-webkit-details-marker {
   display: none;
 }
 
+/* The second "content" line keeps screen readers from reading the sign aloud. */
 summary::before {
   content: "+";
+  content: "+" / "";
   display: inline-block;
   width: 0.9em;
   font-weight: 400;
@@ -315,6 +327,7 @@ summary::before {
 
 details[open] > summary::before {
   content: "\2212";
+  content: "\2212" / "";
 }
 
 details > p {
@@ -355,6 +368,7 @@ details > p {
 @media (max-width: 56em) {
   .page {
     display: block;
+    max-width: 45.5rem;   /* the text column plus the two side margins: centred on tablets */
     padding: 1.5rem 1.25rem 2.5rem;
   }
 
@@ -428,11 +442,24 @@ details > p {
   .menu,
   .links,
   .skip-link,
-  .portrait {
+  .sidebar picture {
     display: none;
   }
 
   a {
     color: inherit;
+  }
+}
+
+/* ---------- Windows contrast themes ---------- */
+
+/* Only the current page keeps its marker in the menu. */
+@media (forced-colors: active) {
+  .menu a {
+    border-color: Canvas;
+  }
+
+  .menu a[aria-current="page"] {
+    border-color: LinkText;
   }
 }

@@ -13,7 +13,8 @@ description: >-
   environmental and urban economics: climate policy, transportation and
   decarbonization.
 
-# Address of the site.
+# Address of the site. Search engines and shared links use it: if the site
+# ever moves to another address, change it here too.
 url: https://www.cordeauhugo.com
 
 # Menu, in order.
@@ -28,7 +29,9 @@ nav:
     url: /cv.pdf
 
 # Profile links shown under the menu. To show one, delete the "#" at the
-# start of its two lines (keep the two spaces before the dash).
+# start of BOTH of its lines (keep the two spaces before the dash).
+# For Google Scholar, first replace PUT-YOUR-ID-HERE with the code found in
+# the address of your Scholar profile.
 links:
 #  - name: Google Scholar
 #    url: https://scholar.google.com/citations?user=PUT-YOUR-ID-HERE
@@ -48,6 +51,7 @@ share_image: /assets/img/social-card.jpg
 # Technical settings. No need to touch these.
 # ----------------------------------------------------------------------
 lang: en
+timezone: America/Toronto   # Montreal's time zone: the footer's "Updated" month follows it
 theme: null   # no outside theme: the look is in _layouts/ and assets/css/site.css
 plugins:
   - jekyll-sitemap

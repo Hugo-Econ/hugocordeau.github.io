@@ -4,3 +4,4 @@ _site/
 _tools/_preview_site/
 _tools/__pycache__/
 _tools/link_report.csv
+_tools/link_report_new.csv

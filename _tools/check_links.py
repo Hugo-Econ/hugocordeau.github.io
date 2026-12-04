@@ -210,7 +210,13 @@ for link in all_links:
     print(f'{row["page"]:12s} line {row["line"]:>3}  {row["state"]:22s} dates: {row["date_check"]:14s} {row["text"][:60]}', flush=True)
     time.sleep(PAUSE_BETWEEN_REQUESTS)
 
-with open(REPORT_FILE, "w", newline="", encoding="utf-8-sig") as report:
+try:
+    report = open(REPORT_FILE, "w", newline="", encoding="utf-8-sig")
+except PermissionError:  # the last report is still open in Excel
+    REPORT_FILE = REPORT_FILE.with_name("link_report_new.csv")
+    report = open(REPORT_FILE, "w", newline="", encoding="utf-8-sig")
+
+with report:
     writer = csv.DictWriter(report, fieldnames=list(report_rows[0].keys()))
     writer.writeheader()
     writer.writerows(report_rows)
