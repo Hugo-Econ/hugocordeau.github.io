@@ -70,4 +70,5 @@ The pages do not show `photo.jpeg` itself but pictures cut from it, kept in `ass
 
 - Served by GitHub Pages from the `main` branch of this repository.
 - The domain `cordeauhugo.com` is registered at Wix. Its DNS points here: four `A` records for `cordeauhugo.com` (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) and a `CNAME` record sending `www` to `hugo-econ.github.io`.
+- HTTPS: GitHub issues and renews the certificate by itself, and **Enforce HTTPS** is ticked in **Settings → Pages**. After any change to the DNS records, GitHub can take about an hour to follow; browsers show a certificate warning in the meantime.
 - If the site stops updating, look at the **Actions** tab of this repository: a red cross there shows the error.
