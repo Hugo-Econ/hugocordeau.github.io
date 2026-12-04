@@ -3,10 +3,12 @@
 
 For each http(s) link in the Markdown pages: is it still reachable, where does
 it end up, and (on the media page) does the date written next to it match the
-date the page itself declares? Results go to _tools/link_report.csv.
+date the page itself declares? Results go to _tools/link_report.csv
+(link_report_new.csv if that file is still open in Excel).
 
-Some news sites refuse automatic visitors (status 401, 403 or 429). Those rows
-say "blocked": open them by hand before concluding anything.
+Some sites refuse automatic visitors (status 401, 403 or 429, or no answer at
+all). Those rows say "blocked" or "no answer": open them by hand before
+concluding anything.
 """
 import csv
 import re
@@ -210,17 +212,18 @@ for link in all_links:
     print(f'{row["page"]:12s} line {row["line"]:>3}  {row["state"]:22s} dates: {row["date_check"]:14s} {row["text"][:60]}', flush=True)
     time.sleep(PAUSE_BETWEEN_REQUESTS)
 
+report_file = REPORT_FILE
 try:
-    report = open(REPORT_FILE, "w", newline="", encoding="utf-8-sig")
+    report = open(report_file, "w", newline="", encoding="utf-8-sig")
 except PermissionError:  # the last report is still open in Excel
-    REPORT_FILE = REPORT_FILE.with_name("link_report_new.csv")
-    report = open(REPORT_FILE, "w", newline="", encoding="utf-8-sig")
+    report_file = REPORT_FILE.with_name("link_report_new.csv")
+    report = open(report_file, "w", newline="", encoding="utf-8-sig")
 
 with report:
     writer = csv.DictWriter(report, fieldnames=list(report_rows[0].keys()))
     writer.writeheader()
     writer.writerows(report_rows)
-print(f"Report written to {REPORT_FILE}")
+print(f"Report written to {report_file}")
 
 
 # %% Summary: what needs a look

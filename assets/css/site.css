@@ -123,6 +123,11 @@ img {
   }
 }
 
+/* More than five profile links: the sidebar is too tall to stay in view, so it scrolls with the page. */
+.sidebar:has(.links li:nth-child(7)) {
+  position: static;
+}
+
 .portrait {
   display: block;
   width: 100%;
@@ -437,6 +442,16 @@ details > p {
   .page {
     display: block;
     padding: 0;
+  }
+
+  /* Landscape paper is wide enough for the screen layout: keep the phone spacing and the footer e-mail. */
+  .sidebar {
+    position: static;
+    margin-bottom: 2rem;
+  }
+
+  .footer-email {
+    display: inline;
   }
 
   .menu,

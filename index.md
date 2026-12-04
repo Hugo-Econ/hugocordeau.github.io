@@ -10,4 +10,6 @@ Department of Economics, Concordia University<br>
 1455 De Maisonneuve Blvd. W., Office H-1155.21<br>
 Montreal, QC H3G 1M8
 
+<!-- The e-mail below is copied from _config.yml: change it there and leave the braces as they are. -->
+
 Email: [{{ site.email }}](mailto:{{ site.email }})
