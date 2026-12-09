@@ -9,7 +9,7 @@ Source of my website, <https://www.cordeauhugo.com>. GitHub rebuilds the site by
 | Change the bio or postal address                | edit `index.md`                                         |
 | Add or edit a paper                             | edit `research.md`                                      |
 | Add an op-ed or an interview                    | edit `media.md`                                         |
-| Replace my CV                                   | save it as `Dropbox\0. Research\CV\Hugo_Cordeau_CV.pdf`, then run `_tools/update_cv.py` (see **The CV** below) |
+| Replace my CV                                   | save it as `Dropbox\0. Research\CV\Hugo_Cordeau_CV.pdf`: the site follows within the hour (see **The CV** below) |
 | Change my title, e-mail, menu or profile links  | edit `_config.yml` (the Email line of `index.md` copies the e-mail from there: leave `{{ site.email }}` as it is) |
 | Change the photo                                | see **The photo** below                                 |
 | Change colours or fonts                         | edit the top of `assets/css/site.css`                   |
@@ -18,7 +18,13 @@ On github.com: open the file, click the pencil, edit, then **Commit changes**.
 
 ### The CV
 
-The site's CV always comes from `C:\Users\Hugo\Dropbox\0. Research\CV\Hugo_Cordeau_CV.pdf`. After saving a new version there, run `_tools/update_cv.py` (in Spyder, run the whole file). It copies that PDF to `cv.pdf`, refuses to publish if the CV prints a phone number, then commits and pushes. If the site already has that CV, it says so and changes nothing.
+The site's CV always comes from `C:\Users\Hugo\Dropbox\0. Research\CV\Hugo_Cordeau_CV.pdf`. Save a new version there and it goes online by itself:
+
+- Every hour, the Windows task **Website CV update** (Task Scheduler) runs `_tools/update_cv.py --auto` on my desktop. When the CV has changed, it copies it to `cv.pdf`, commits and pushes; the site shows it about a minute later. A CV saved less than two minutes earlier waits for the next hour (Dropbox may still be writing it). The task runs only while I am logged in, and catches up after the PC wakes.
+- It refuses to publish a CV that prints a phone number. If it cannot publish (that, or GitHub out of reach), a message box says why, once per problem, and it tries again every hour.
+- What it did is in `_tools/update_cv_log.txt` (on my computer only, not on GitHub).
+- To publish at once: run `_tools/update_cv.py` in Spyder (the whole file).
+- To stop it: Task Scheduler → **Website CV update** → Disable (or Delete).
 
 ### A paper (copy into `research.md`)
 
@@ -58,7 +64,7 @@ The pages do not show `photo.jpeg` itself but pictures cut from it, kept in `ass
 | File or folder        | Role                                                                    |
 | --------------------- | ----------------------------------------------------------------------- |
 | `index.md`, `research.md`, `media.md` | the three pages                                         |
-| `cv.pdf`              | the CV behind the "CV" menu item, a copy of `Dropbox\0. Research\CV\Hugo_Cordeau_CV.pdf` made by `_tools/update_cv.py` |
+| `cv.pdf`              | the CV behind the "CV" menu item, a copy of `Dropbox\0. Research\CV\Hugo_Cordeau_CV.pdf`, kept up to date by `_tools/update_cv.py` |
 | `papers/`             | PDFs of my papers, linked from `research.md`. The `.gitkeep` file inside only keeps the folder on GitHub while it is empty: leave it. |
 | `_config.yml`         | name, title, e-mail, menu, profile links                                |
 | `_layouts/`           | the frame around every page (sidebar, menu, footer)                     |

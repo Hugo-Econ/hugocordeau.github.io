@@ -5,3 +5,4 @@ _tools/_preview_site/
 _tools/__pycache__/
 _tools/link_report.csv
 _tools/link_report_new.csv
+_tools/update_cv_log.txt
